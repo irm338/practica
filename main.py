@@ -10,5 +10,10 @@ def agregar_producto(nombre, precio, cantidad):
     "cantidad": cantidad,
 }
     return producto
+def mostrar_productos(productos):
+    print("Productos en el inventario:")
+    for producto in productos:
+        print(f"Nombre: {producto['nombre']}, Precio: {producto['precio']}, Cantidad: {producto['cantidad']}")
+
     
 
